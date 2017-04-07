@@ -45,3 +45,13 @@ _Afin que_ je puisse mieux gérer sa croissance
 
 * TST08 : Un poussin a une seule maman 
 * TST09 : L'âge est supérieur ou égal à 0    
+
+# US06 – Gérer les couples – Auteur : Alice
+
+_En tant que_ propriétaire de Poulet, 
+Je souhaite, pour chaque poulet, connaitre son conjoint 
+
+_Afin que_ je puisse mieux gérer la reproduction
+
+* TST10 : Les poulets sont des couples monogames 
+  
